@@ -1,0 +1,25 @@
+type
+	Student
+	{
+		str name;
+		int marks;
+	}
+endtype
+
+int main()
+{
+decl
+	int ini,temp;
+	Student stu;
+enddecl
+
+begin
+	ini = exposcall("Heapset");
+	stu = exposcall("Alloc",2);
+	stu.name="John";
+	stu.marks=89;
+	temp=exposcall("Write",-2,stu.name);
+	temp=exposcall("Write",-2,stu.marks);
+	return 0;
+end
+}

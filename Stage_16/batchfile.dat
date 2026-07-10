@@ -1,0 +1,6 @@
+load --int=console /home/hari/myexpos/Workdir/Stage_16/console.xsm
+load --init /home/hari/myexpos/Workdir/Stage_16/gcd.xsm
+load --int=6 /home/hari/myexpos/Workdir/Stage_16/int6.xsm
+load --module 4 /home/hari/myexpos/Workdir/Stage_16/device_manager.xsm
+load --module 7 /home/hari/myexpos/Workdir/Stage_16/boot_module.xsm
+load --module 5 /home/hari/myexpos/Workdir/Stage_14/module_5.xsm

@@ -1,0 +1,4 @@
+load --int=9 /home/hari/myexpos/Workdir/Stage_17/Interrupt_9.xsm
+load --module 1 /home/hari/myexpos/Workdir/Stage_17/Module_1.xsm
+load --module 2 /home/hari/myexpos/Workdir/Stage_17/module_2.xsm
+load --module 7 /home/hari/myexpos/Workdir/Stage_17/boot_module.xsm
